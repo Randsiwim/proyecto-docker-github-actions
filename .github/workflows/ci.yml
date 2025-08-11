@@ -23,7 +23,7 @@ jobs:
         run: flake8 .
 
       - name: Ejecutar pruebas con pytest
-        run: pytest
+        run:  python -m pytest
 
       - name: Configurar QEMU (para multi-plataforma)
         uses: docker/setup-qemu-action@v3
